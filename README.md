@@ -103,7 +103,32 @@ Hạn chế hiện tại
 
 Ứng dụng sử dụng useState để quản lý dữ liệu ghi chú trong bộ nhớ. Vì vậy, dữ liệu mới tạo sẽ không được lưu lại sau khi đóng ứng dụng hoặc tải lại ứng dụng.
 
-7. Quá trình sử dụng AI và tự giải quyết vấn đề
+7.hình ảnh
+
+Ảnh 1: trang chủ
+
+
+<img width="1170" height="2532" alt="image" src="https://github.com/user-attachments/assets/c7fe8651-c7a3-4695-a2da-347c219d2c7e" />
+
+Ảnh 2: nút thêm
+
+
+<img width="1170" height="2532" alt="image" src="https://github.com/user-attachments/assets/0d70d783-5e13-40ae-9606-1e0ae2578ce6" />
+
+
+Ảnh 3: nút xóa
+
+
+<img width="1170" height="2532" alt="image" src="https://github.com/user-attachments/assets/6924da83-c22f-4303-986c-35aa66038249" />
+
+
+Ảnh 4: nút sửa
+
+
+<img width="1170" height="2532" alt="image" src="https://github.com/user-attachments/assets/ed012d24-523c-40cd-af98-a12068301c3e" />
+
+
+8. Quá trình sử dụng AI và tự giải quyết vấn đề
 
 Trong quá trình thực hiện bài thực hành, em có sử dụng AI để hỗ trợ tìm hiểu cấu trúc ứng dụng React Native, cách chia màn hình, xử lý dữ liệu bằng useState và sửa lỗi trong quá trình chạy ứng dụng.
 
